@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema"
+           targetNamespace="http://example.com/raster"
+           xmlns:tns="http://example.com/raster"
+           elementFormDefault="qualified">
+
+    <xs:element name="getRaster">
+        <xs:complexType>
+            <xs:sequence>
+
+            </xs:sequence>
+        </xs:complexType>
+    </xs:element>
+
+    <xs:element name="getRasterByCoordinatesRequest">
+        <xs:complexType>
+            <xs:sequence>
+                <xs:element name="minX" type="xs:double"/>
+                <xs:element name="minY" type="xs:double"/>
+                <xs:element name="maxX" type="xs:double"/>
+                <xs:element name="maxY" type="xs:double"/>
+            </xs:sequence>
+        </xs:complexType>
+    </xs:element>
+
+    <xs:element name="getRasterByPixelsRequest">
+        <xs:complexType>
+            <xs:sequence>
+                <xs:element name="minX" type="xs:double"/>
+                <xs:element name="minY" type="xs:double"/>
+                <xs:element name="maxX" type="xs:double"/>
+                <xs:element name="maxY" type="xs:double"/>
+            </xs:sequence>
+        </xs:complexType>
+    </xs:element>
+
+    <xs:element name="getRasterResponse">
+        <xs:complexType>
+            <xs:sequence>
+                <xs:element name="image" type="xs:string"/>
+            </xs:sequence>
+        </xs:complexType>
+    </xs:element>
+
+</xs:schema>
